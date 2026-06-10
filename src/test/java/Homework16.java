@@ -20,7 +20,7 @@ public class Homework16 extends BaseTest {
         String url = "https://qa.koel.app/";
         driver.get(url);
 
-        WebElement registrationLink = driver.findElement(By.cssSelector("href='registration']"));
+        WebElement registrationLink = driver.findElement(By.cssSelector("[href='registration']"));
         registrationLink.click();
 
         String registrationUrl = "https://qa.koel.app/registration";
